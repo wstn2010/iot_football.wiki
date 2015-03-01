@@ -10,4 +10,4 @@ Welcome to the iot_football wiki!
 
 [memo]
 * Entry page: http://armcontest.elektor.com
-* I want to use this board => ![](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=FRDM-K64F)
+* I want to use [FRDM-K64F](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=FRDM-K64F)
