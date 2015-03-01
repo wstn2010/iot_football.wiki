@@ -5,7 +5,7 @@ I expect that if a ball has other functionality itself, it enhances football enj
 Here, I call it IOTball.
 
 [how]
-* Embeds device board into ball
+* Embeds device board into a ball
 * Measures moves of the ball using Accelerometer/Magnetometer on the board
     * Later, calculates a rotation, impact intensity, an orbit from gathered data
 * Fix device board in the ball
