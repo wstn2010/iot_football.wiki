@@ -8,6 +8,13 @@ Welcome to the iot_football wiki!
     * like this => ![](https://dl.dropboxusercontent.com/u/3352587/how_to_fix.jpg)
 * Measured data are transmitted to mobile device via SDHC wifi card
 
+[applications]
+* night-football: lighted using LED. reflect judgements on the ball, such as throwing, yellow-card, left-time
+* solo-play: practice of free-kick, analyze my kick
+* training: measures fundamental technique
+* virtual replay: replay measured data with 3D animation
+* kick informatics: link data to videography using OpenCV => display any analysis on a movie, optimize parameters for interpreting sensor data  
+
 [memo]
 * Entry page: http://armcontest.elektor.com
 * I want to use [FRDM-K64F](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=FRDM-K64F)
