@@ -7,7 +7,7 @@ Here, I call it IOTball.
 [how]
 * Embeds device board into ball
 * Measures moves of the ball using Accelerometer/Magnetometer on the board
-    * Later, calculates a rotation, impact intensity, an orbit 
+    * Later, calculates a rotation, impact intensity, an orbit from gathered data
 * Fix device board in the ball
     * like this => ![](https://dl.dropboxusercontent.com/u/3352587/how_to_fix.jpg)
 * Measured data are transmitted to mobile device via SDHC wifi card
