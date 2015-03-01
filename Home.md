@@ -1,4 +1,4 @@
 Welcome to the iot_football wiki!
 
 [memo]
-* How to fix a device: ![](http://www.google.co.jp/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAcQjRw&url=http%3A%2F%2Fwww.google.co.jp%2Furl%3Fsa%3Di%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dimages%26cd%3D%26cad%3Drja%26uact%3D8%26ved%3D0CAcQjRw%26url%3Dhttp%253A%252F%252Fgigazine.net%252Fnews%252F20131105-gimball-flying-robot%252F%26ei%3DQHDyVMDNJ4vi8AX97YDIBQ%26bvm%3Dbv.87269000%2Cd.dGc%26psig%3DAFQjCNFtgnlOAD3TnKv9p3gui1xOux9yaQ%26ust%3D1425260951745176&ei=QHDyVMDNJ4vi8AX97YDIBQ&bvm=bv.87269000,d.dGc&psig=AFQjCNFtgnlOAD3TnKv9p3gui1xOux9yaQ&ust=1425260951745176)
+* How to fix a device: ![](https://dl.dropboxusercontent.com/u/3352587/how_to_fix.jpg)
