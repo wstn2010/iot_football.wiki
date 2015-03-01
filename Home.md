@@ -1,5 +1,9 @@
 Welcome to the iot_football wiki!
 
+Football is loved by people in the world.
+I expect that if a ball has other functionality itself, it enhances football enjoyment.
+Here, I call it IOTball.
+
 [how]
 * Embeds device board into ball
 * Measures moves of the ball using Accelerometer/Magnetometer on the board
