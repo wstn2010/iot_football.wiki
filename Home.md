@@ -10,14 +10,16 @@ Here, I call it IOTball.
     * Later, calculates a rotation, impact intensity, an orbit from gathered data
 * Fix device board in the ball
     * like this => ![](https://dl.dropboxusercontent.com/u/3352587/how_to_fix.jpg)
-* Measured data are transmitted to mobile device via SDHC wifi card
+* Measured data are transmitted to mobile device via SDHC wifi card in realtime
 
 [applications]
 * night-football: lighted using LED. reflect judgements on the ball, such as throwing, yellow-card, left-time
-* solo-play: practice of free-kick, analyze my kick
-* training: measures fundamental technique
-* virtual replay: replay measured data with 3D animation
+* solo-play: practice of free-kick, analyze my kick (*1)
+* training: measures fundamental technique (*1)
+* virtual replay: replay measured data with 3D animation (*1)
 * kick informatics: link data to videography using OpenCV => display any analysis on a movie, optimize parameters for interpreting sensor data  
+
+(*1) we have already be able to play with => http://micoach.adidas.com/jp/smartball/
 
 [memo]
 * Entry page: http://armcontest.elektor.com
