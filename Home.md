@@ -19,7 +19,7 @@ Here, I call it IOTball.
 * virtual replay: replay measured data with 3D animation (*1)
 * kick informatics: link data to videography using OpenCV => display any analysis on a movie, optimize parameters for interpreting sensor data  
 
-(*1) we have already be able to play with => http://micoach.adidas.com/jp/smartball/
+(*1) orz... we have already be able to play with => http://micoach.adidas.com/jp/smartball/
 
 [memo]
 * Entry page: http://armcontest.elektor.com
