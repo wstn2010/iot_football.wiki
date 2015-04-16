@@ -23,4 +23,5 @@ Here, I call it IOTball.
 
 [memo]
 * Entry page: http://armcontest.elektor.com <= my proposal has been accepted.
-* I want to use [FRDM-K64F](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=FRDM-K64F)
+* I use [FRDM-K64F](http://www.freescale.com/webapp/sps/site/prod_summary.jsp?code=FRDM-K64F)
+* a location of opencv lib: /usr/local/Cellar/opencv/2.4.10.1/lib/
